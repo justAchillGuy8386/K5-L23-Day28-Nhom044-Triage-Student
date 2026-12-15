@@ -7,9 +7,19 @@ python -m evalkit --metrics all --v1
 python -m evalkit --metrics all
 python -m evalkit --metrics all --v1 --consecutive-idsw
 python -m evalkit --metrics all --consecutive-idsw
-python -m evalkit --metrics all --iou 0.5   (và --v1; lặp lại cho 0.1 0.2 0.4 0.7)
-python p1_metrics.py   (script P1 gọi đúng các hàm evalkit trên và gom bảng)
+python -m evalkit --metrics all --iou 0.1 --v1
+python -m evalkit --metrics all --iou 0.1
+python -m evalkit --metrics all --iou 0.2 --v1
+python -m evalkit --metrics all --iou 0.2
+python -m evalkit --metrics all --iou 0.4 --v1
+python -m evalkit --metrics all --iou 0.4
+python -m evalkit --metrics all --iou 0.5 --v1
+python -m evalkit --metrics all --iou 0.5
+python -m evalkit --metrics all --iou 0.7 --v1
+python -m evalkit --metrics all --iou 0.7
 ```
+
+Bảng dưới được gom từ kết quả các lệnh trên (cùng hàm `load_seq`, `match_all`, `count_seq`, `summarize` của evalkit); số gộp ở mọi ngưỡng đã đối chiếu với dòng GỘP của lệnh tương ứng.
 
 ## Gộp 5 sequence
 

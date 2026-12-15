@@ -66,7 +66,7 @@ Cột *Mất / được*: số hộp v1 khớp nhưng v2 không / v2 khớp như
 
 | Lát | Định nghĩa | Recall v1 (a/b) | Recall v2 (a/b) | Δ điểm | Mất / được | Phần mức giảm / tỉ trọng hộp | Nhận xét |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Track ngắn (< 10 frame) | số frame có nhãn của track | 82,4% (3501/4251) | 77,9% (3312/4251) | -4,4 | 189 / 0 | 77% / 62% | Phần mức giảm 77% so với tỉ trọng 62%: track class 5 ngắn (190 track, 522 hộp) |
+| Track ngắn (< 10 frame) | số frame có nhãn của track | 82,4% (3501/4251) | 77,9% (3312/4251) | -4,4 | 189 / 0 | 77% / 62% | Phần mức giảm 77% so với tỉ trọng 62%; 184/190 track class 5 dài < 10 frame (446/522 hộp class 5 nằm ở lát này), nên lát này phần lớn phản ánh class 5 |
 | Track 10–29 frame | như trên | 85,1% (1647/1935) | 82,3% (1593/1935) | -2,8 | 54 / 0 | 22% / 28% | Không lệch đáng kể so với mức chung |
 | Track dài (≥ 30 frame) | như trên | 84,9% (535/630) | 84,6% (533/630) | -0,3 | 2 / 0 | 1% / 9% | Không lệch đáng kể so với mức chung |
 
